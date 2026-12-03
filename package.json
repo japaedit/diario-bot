@@ -1,0 +1,17 @@
+{
+  "name": "bot-fac-essencial",
+  "version": "1.1.0",
+  "description": "Bot Discord FAC com apenas Ação, Registro, Hierarquia e Parceria",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check src/db.js && node --check src/util.js && node --check src/hierarquia.js && node --check src/modules/acoes.js && node --check src/modules/config.js && node --check src/modules/eventos.js && node --check src/modules/parcerias.js && node --check src/modules/setagem.js"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.0",
+    "dotenv": "^16.4.5"
+  }
+}

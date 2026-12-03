@@ -1,0 +1,35 @@
+{
+  "config": {
+    "nome": "TESTE",
+    "cor": "#C0392B",
+    "logo": "",
+    "banner": "",
+    "tagAfastado": "[AFAST]",
+    "textoRecepcao": "",
+    "canais": {},
+    "cargos": {},
+    "hierarquia": [],
+    "ticketTipos": [
+      "Suporte",
+      "Denúncia",
+      "Parceria",
+      "Outros"
+    ],
+    "cicloFarm": 0,
+    "paineis": {}
+  },
+  "membros": {},
+  "setagens": {},
+  "desligamentos": {},
+  "afastados": {},
+  "farms": [],
+  "baus": {},
+  "acoes": {},
+  "parcerias": [],
+  "tickets": {},
+  "registros": [],
+  "contadores": {
+    "acao": 0,
+    "ticket": 0
+  }
+}
